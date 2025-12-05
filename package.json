@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.17",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "react-icons": "^5.5.0",
+    "tailwindcss": "^4.1.17"
+  },
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "hello ",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "node",
+    "hello"
+  ],
+  "author": "imrn",
+  "license": "ISC"
+}
